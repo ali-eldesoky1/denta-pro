@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta name="author" content="Dental Pro" />
+    <meta
+      name="description"
+      content="تعرف على Dental Pro ورؤيتنا ورسالتنا في تقديم خدمات رعاية الأسنان."
+    />
+
+    <title>عن العيادة | Dental Pro</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      const savedTheme = localStorage.getItem("theme");
+
+      if (savedTheme === "dark") {
+        document.documentElement.classList.add("dark-mode");
+      }
+    </script>
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="responsive.css" />
+    <link rel="stylesheet" href="about.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar">
+        <a href="#" class="logo">
+          <span class="logo-icon">
+            <i class="fa-solid fa-tooth"></i>
+          </span>
+          <span>DENTAL <b>PRO</b></span>
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="about.html" class="active">عن العيادة</a></li>
+          <li><a href="services.html">خدماتنا</a></li>
+          <li><a href="doctors.html">الأطباء</a></li>
+          <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button class="theme-btn" id="themeBtn" aria-label="تغيير المظهر">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+
+          <button
+            class="menu-btn"
+            id="menuBtn"
+            aria-label="فتح القائمة"
+            aria-expanded="false"
+          >
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </nav>
+
+      <!-- Sidebar Overlay -->
+      <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+      <!-- Mobile Sidebar -->
+      <aside class="mobile-sidebar" id="mobileSidebar">
+        <div class="sidebar-header">
+          <a href="#" class="sidebar-logo">
+            <span class="sidebar-logo-icon">
+              <i class="fa-solid fa-tooth"></i>
+            </span>
+
+            <span>DENTAL <b>PRO</b></span>
+          </a>
+
+          <button
+            class="sidebar-close"
+            id="sidebarClose"
+            aria-label="إغلاق القائمة"
+          >
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <div class="sidebar-divider"></div>
+
+        <div class="sidebar-content">
+          <span class="sidebar-title">القائمة الرئيسية</span>
+
+          <ul class="sidebar-links">
+            <li>
+              <a href="index.html">
+                <i class="fa-solid fa-house"></i>
+                <span>الرئيسية</span>
+                <i class="fa-solid fa-angle-left arrow"></i>
+              </a>
+            </li>
+
+            <li>
+              <a href="about.html" class="active">
+                <i class="fa-solid fa-circle-info"></i>
+                <span>عن العيادة</span>
+                <i class="fa-solid fa-angle-left arrow"></i>
+              </a>
+            </li>
+
+            <li>
+              <a href="services.html">
+                <i class="fa-solid fa-tooth"></i>
+                <span>خدماتنا</span>
+                <i class="fa-solid fa-angle-left arrow"></i>
+              </a>
+            </li>
+
+            <li>
+              <a href="doctors.html">
+                <i class="fa-solid fa-user-doctor"></i>
+                <span>الأطباء</span>
+                <i class="fa-solid fa-angle-left arrow"></i>
+              </a>
+            </li>
+
+            <li>
+              <a href="contact.html">
+                <i class="fa-solid fa-headset"></i>
+                <span>تواصل معنا</span>
+                <i class="fa-solid fa-angle-left arrow"></i>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="sidebar-footer">
+          <div class="sidebar-footer-icon">
+            <i class="fa-solid fa-heart-pulse"></i>
+          </div>
+
+          <p>ابتسامتك هي أولويتنا</p>
+          <span>Dental Pro - رعاية تستحق ثقتك</span>
+        </div>
+      </aside>
+    </header>
+
+    <main>
+      <!-- ABOUT HERO -->
+      <section class="about-hero">
+        <div class="about-hero-content">
+          <div>
+            <span class="section-label">
+              <i class="fa-solid fa-tooth"></i>
+              تعرف علينا
+            </span>
+
+            <h1>
+              ابتسامتك تستحق
+              <span>اهتمامًا استثنائيًا</span>
+            </h1>
+
+            <p>
+              في Dental Pro نؤمن أن العناية بالأسنان ليست مجرد علاج لمشكلة صحية،
+              بل هي رحلة متكاملة نحو صحة أفضل وابتسامة أكثر ثقة وراحة.
+            </p>
+
+            <a href="services.html" class="main-btn">
+              اكتشف خدماتنا
+              <i class="fa-solid fa-arrow-left"></i>
+            </a>
+          </div>
+
+          <div class="about-hero-image">
+            <img src="doctor.png" alt="Dental Pro" />
+          </div>
+        </div>
+      </section>
+
+      <!-- WHO WE ARE -->
+      <section class="who-we-are">
+        <div class="section-heading">
+          <span class="section-label">من نحن؟</span>
+
+          <h2>
+            تعرف على
+            <span>Dental Pro</span>
+          </h2>
+
+          <p>وجهتك للعناية بصحة الفم والأسنان.</p>
+        </div>
+
+        <div class="who-content">
+          <div class="who-text">
+            <h3>رعاية تبدأ بالاهتمام وتستمر بالثقة</h3>
+
+            <p>
+              Dental Pro هو مشروع لمركز متخصص في تقديم خدمات طب الأسنان، يهدف
+              إلى توفير تجربة علاجية تجمع بين الاهتمام بصحة المريض والحرص على
+              راحته وتقديم المعلومات الطبية بصورة واضحة ومفهومة.
+            </p>
+
+            <p>
+              نؤمن بأن لكل مريض احتياجات مختلفة، ولذلك تقوم فلسفتنا على فهم
+              الحالة أولًا، ثم توضيح الخيارات العلاجية المناسبة، ومساعدة المريض
+              على اتخاذ قراره بالتعاون مع الطبيب المختص.
+            </p>
+
+            <p>
+              نسعى إلى بناء علاقة قائمة على الاحترام والثقة والتواصل الجيد، بحيث
+              يشعر المريض بالاطمئنان في جميع مراحل رحلته العلاجية.
+            </p>
+          </div>
+
+          <div class="who-highlight">
+            <i class="fa-solid fa-tooth"></i>
+
+            <h3>صحة أسنانك أولويتنا</h3>
+
+            <p>
+              نهتم بالتفاصيل الصغيرة التي تصنع فرقًا كبيرًا في تجربة المريض.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- OUR STORY -->
+      <section class="our-story">
+        <div class="section-heading">
+          <span class="section-label">قصتنا</span>
+
+          <h2>
+            بداية هدفها
+            <span>ابتسامة أفضل</span>
+          </h2>
+        </div>
+
+        <div class="story-content">
+          <p>
+            بدأت فكرة Dental Pro من الإيمان بأهمية توفير تجربة متكاملة للعناية
+            بالأسنان، لا تقتصر على تقديم العلاج فقط، بل تشمل التوعية والاهتمام
+            والتواصل المستمر مع المريض.
+          </p>
+
+          <p>
+            ومن خلال هذه الفكرة، نسعى إلى تقديم نموذج للرعاية يعتمد على التنظيم
+            الجيد، ووضوح المعلومات، والاهتمام باحتياجات كل حالة.
+          </p>
+
+          <p>
+            رحلتنا مبنية على التطوير المستمر والعمل على تحسين تجربة المريض في كل
+            خطوة، بداية من الاستفسار والحجز وحتى المتابعة بعد الزيارة.
+          </p>
+        </div>
+      </section>
+
+      <!-- VISION & MISSION -->
+      <section class="vision-mission">
+        <div class="section-heading">
+          <span class="section-label">طموحنا ورسالتنا</span>
+
+          <h2>
+            ما الذي
+            <span>نسعى إليه؟</span>
+          </h2>
+        </div>
+
+        <div class="vision-cards">
+          <article class="vision-card">
+            <div class="card-icon">
+              <i class="fa-solid fa-eye"></i>
+            </div>
+
+            <h3>رؤيتنا</h3>
+
+            <p>
+              أن نكون نموذجًا متميزًا في تقديم خدمات رعاية الأسنان، وأن نساهم في
+              نشر الوعي بأهمية الوقاية والاهتمام بصحة الفم، مع العمل المستمر على
+              تطوير جودة تجربة المرضى.
+            </p>
+          </article>
+
+          <article class="vision-card">
+            <div class="card-icon">
+              <i class="fa-solid fa-bullseye"></i>
+            </div>
+
+            <h3>رسالتنا</h3>
+
+            <p>
+              تقديم تجربة رعاية تعتمد على الاستماع للمريض، وفهم احتياجاته،
+              وتوضيح الخيارات العلاجية المتاحة، مع الاهتمام بالمعايير المهنية
+              والأخلاقية في جميع مراحل الخدمة.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- OUR VALUES -->
+      <section class="our-values">
+        <div class="section-heading">
+          <span class="section-label">مبادئنا</span>
+
+          <h2>
+            القيم التي
+            <span>نؤمن بها</span>
+          </h2>
+
+          <p>مجموعة من المبادئ التي توجه طريقة تعاملنا مع كل مريض.</p>
+        </div>
+
+        <div class="values-grid">
+          <article class="value-card">
+            <i class="fa-solid fa-heart"></i>
+
+            <h3>الاهتمام</h3>
+
+            <p>نضع احتياجات المريض وراحته في مقدمة أولويات تجربة الرعاية.</p>
+          </article>
+
+          <article class="value-card">
+            <i class="fa-solid fa-handshake"></i>
+
+            <h3>الثقة</h3>
+
+            <p>نحرص على التواصل الواضح والصدق في توضيح المعلومات والخيارات.</p>
+          </article>
+
+          <article class="value-card">
+            <i class="fa-solid fa-shield-halved"></i>
+
+            <h3>المسؤولية</h3>
+
+            <p>
+              نؤمن بأهمية الالتزام بالمعايير المهنية وأخلاقيات الرعاية الصحية.
+            </p>
+          </article>
+
+          <article class="value-card">
+            <i class="fa-solid fa-lightbulb"></i>
+
+            <h3>التطوير</h3>
+
+            <p>
+              نسعى إلى التعلم والتحسين المستمر ومواكبة التطورات في مجال طب
+              الأسنان.
+            </p>
+          </article>
+
+          <article class="value-card">
+            <i class="fa-solid fa-users"></i>
+
+            <h3>الاحترام</h3>
+
+            <p>نحترم اختلاف احتياجات المرضى ونحرص على التعامل معهم بتقدير.</p>
+          </article>
+
+          <article class="value-card">
+            <i class="fa-solid fa-comments"></i>
+
+            <h3>التواصل</h3>
+
+            <p>نؤمن بأن فهم المريض لخطة الرعاية جزء أساسي من تجربته.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- WHY CHOOSE US -->
+      <section class="why-us">
+        <div class="section-heading">
+          <span class="section-label">لماذا نحن؟</span>
+
+          <h2>
+            تجربة مختلفة
+            <span>تبدأ من هنا</span>
+          </h2>
+        </div>
+
+        <div class="why-content">
+          <div class="why-item">
+            <i class="fa-solid fa-user-doctor"></i>
+
+            <div>
+              <h3>الاهتمام بالتخصص</h3>
+
+              <p>
+                توجيه كل حالة إلى التخصص المناسب وفقًا لاحتياجاتها وتقييم
+                الطبيب.
+              </p>
+            </div>
+          </div>
+
+          <div class="why-item">
+            <i class="fa-solid fa-clipboard-check"></i>
+
+            <div>
+              <h3>وضوح الخطة العلاجية</h3>
+
+              <p>توضيح خطوات العلاج والخيارات المتاحة للمريض قبل البدء.</p>
+            </div>
+          </div>
+
+          <div class="why-item">
+            <i class="fa-solid fa-calendar-check"></i>
+
+            <div>
+              <h3>تنظيم المواعيد</h3>
+
+              <p>توفير تجربة حجز منظمة تساعد على تسهيل زيارة المريض.</p>
+            </div>
+          </div>
+
+          <div class="why-item">
+            <i class="fa-solid fa-comments"></i>
+
+            <div>
+              <h3>الاهتمام بالمتابعة</h3>
+
+              <p>الاهتمام بالتواصل مع المريض ومتابعة احتياجاته بعد الزيارة.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- OUR COMMITMENT -->
+      <section class="our-commitment">
+        <div class="commitment-content">
+          <span class="section-label"> التزامنا تجاهك </span>
+
+          <h2>
+            لأن الرعاية الجيدة تبدأ من
+            <span>الاهتمام الحقيقي</span>
+          </h2>
+
+          <p>
+            نؤمن أن تجربة المريض الناجحة لا تعتمد على العلاج وحده، بل تشمل
+            الاستماع إليه، واحترام وقته، وتوضيح المعلومات له، والاهتمام براحة
+            تجربته في كل مرحلة.
+          </p>
+
+          <a href="appointment.html" class="main-btn">
+            احجز موعدك الآن
+            <i class="fa-solid fa-arrow-left"></i>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contact">
+      <div class="footer-container">
+        <!-- BRAND -->
+        <div class="footer-brand">
+          <a href="#" class="footer-logo">
+            <span class="footer-logo-icon">
+              <i class="fa-solid fa-tooth"></i>
+            </span>
+
+            <span>DENTAL <b>PRO</b></span>
+          </a>
+
+          <p>
+            نهتم بصحة أسنانك ونسعى دائمًا لمنحك ابتسامة صحية ومشرقة من خلال أفضل
+            الخدمات الطبية وأحدث التقنيات.
+          </p>
+
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <a href="#" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="#" aria-label="WhatsApp">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="footer-links">
+          <h3>روابط سريعة</h3>
+
+          <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="about.html">عن العيادة</a></li>
+            <li><a href="services.html">خدماتنا</a></li>
+            <li><a href="doctors.html">الأطباء</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+          </ul>
+        </div>
+
+        <!-- SERVICES -->
+        <div class="footer-links">
+          <h3>خدماتنا</h3>
+
+          <ul>
+            <li><a href="services.html#cleaning">تنظيف الأسنان</a></li>
+            <li><a href="services.html#whitening">تبييض الأسنان</a></li>
+            <li><a href="services.html#braces">تقويم الأسنان</a></li>
+            <li><a href="services.html#implants">زراعة الأسنان</a></li>
+            <li><a href="services.html#root-canal">علاج العصب</a></li>
+          </ul>
+        </div>
+
+        <!-- CONTACT -->
+        <div class="footer-contact">
+          <h3>تواصل معنا</h3>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>عنوان العيادة يضاف هنا</span>
+          </div>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <span>رقم الهاتف يضاف هنا</span>
+          </div>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-clock"></i>
+            <span>مواعيد العمل: يتم تحديدها لاحقًا</span>
+          </div>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span>البريد الإلكتروني يضاف هنا</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- FOOTER BOTTOM -->
+      <div class="footer-bottom">
+        <p>© 2026 <span>DENTAL PRO</span> - جميع الحقوق محفوظة.</p>
+
+        <a href="#">
+          صُمم بعناية لابتسامتك
+          <i class="fa-solid fa-heart"></i>
+        </a>
+      </div>
+    </footer>
+    <button
+      class="back-to-top"
+      id="backToTop"
+      aria-label="العودة إلى أعلى الصفحة"
+    >
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+    <script src="main.js"></script>
+  </body>
+</html>

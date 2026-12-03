@@ -1,0 +1,677 @@
+/* ========================================
+   ABOUT PAGE
+   Dental Pro - Main Theme
+======================================== */
+
+/* GENERAL */
+
+main {
+  width: 100%;
+  overflow: hidden;
+}
+
+.about-hero,
+.who-we-are,
+.our-story,
+.vision-mission,
+.our-values,
+.why-us,
+.our-commitment {
+  width: 100%;
+  padding: 90px 0;
+}
+
+.about-hero-content,
+.who-content,
+.story-content,
+.vision-cards,
+.values-grid,
+.why-content,
+.commitment-content {
+  width: 88%;
+  max-width: 1350px;
+  margin: auto;
+}
+
+/* ========================================
+   SECTION LABEL
+======================================== */
+
+.section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 17px;
+  background: var(--bg-secondary);
+  color: var(--primary);
+  border: 1px solid var(--border);
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 22px;
+}
+
+/* ========================================
+   SECTION HEADINGS
+======================================== */
+
+.section-heading {
+  width: 88%;
+  max-width: 1350px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.section-heading h2 {
+  font-size: clamp(28px, 3vw, 42px);
+  font-weight: 800;
+  color: var(--text);
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+.section-heading h2 span,
+.about-hero h1 span,
+.commitment-content h2 span {
+  color: var(--primary);
+}
+
+.section-heading p {
+  color: var(--text-secondary);
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+/* ========================================
+   ABOUT HERO
+======================================== */
+
+.about-hero {
+  width: 100%;
+  min-height: 650px;
+  padding: 65px 0;
+  background: var(--bg);
+  overflow: hidden;
+}
+
+.about-hero-content {
+  width: 88%;
+  max-width: 1350px;
+  margin: auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 70px;
+}
+
+.about-hero-content > div:first-child {
+  flex: 1;
+}
+
+.about-hero .section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 10px 18px;
+
+  border-radius: 30px;
+
+  background: var(--bg-secondary);
+  color: var(--primary);
+
+  font-size: 13px;
+  font-weight: 700;
+
+  border: 1px solid var(--border);
+}
+
+.about-hero h1 {
+  margin-top: 25px;
+
+  font-size: clamp(35px, 4vw, 58px);
+  line-height: 1.6;
+  font-weight: 800;
+
+  color: var(--text);
+}
+
+.about-hero h1 span {
+  display: block;
+  color: var(--primary);
+}
+
+.about-hero-content p {
+  max-width: 550px;
+
+  margin-top: 18px;
+
+  color: var(--text-secondary);
+
+  font-size: 15px;
+  line-height: 2.2;
+}
+
+.about-hero .main-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+
+  padding: 14px 23px;
+
+  margin-top: 30px;
+
+  border-radius: 12px;
+
+  background: var(--primary);
+  color: white;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  transition: var(--transition);
+}
+
+.about-hero .main-btn:hover {
+  background: var(--primary-dark);
+  transform: translateY(-3px);
+}
+.about-hero-image {
+  width: 500px;
+  height: 500px;
+  max-width: 48%;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+
+  transition: var(--transition);
+}
+
+.about-hero-image img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+  object-position: center;
+
+  border: none;
+  border-radius: 0;
+
+  display: block;
+}
+
+.about-hero-image:hover {
+  transform: translateY(-7px);
+}
+
+/* ========================================
+   BUTTON
+======================================== */
+
+.main-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 15px 27px;
+  background: var(--primary);
+  color: #fff;
+  border: 1px solid var(--primary);
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.main-btn:hover {
+  background: var(--primary-dark);
+  border-color: var(--primary-dark);
+  transform: translateY(-4px);
+}
+
+.main-btn i {
+  transition: var(--transition);
+}
+
+.main-btn:hover i {
+  transform: translateX(-5px);
+}
+
+/* ========================================
+   WHO WE ARE
+======================================== */
+
+.who-we-are {
+  background: var(--bg-secondary);
+}
+
+.who-content {
+  display: grid;
+  grid-template-columns: 1.5fr 0.8fr;
+  align-items: center;
+  gap: 45px;
+}
+
+.who-text h3 {
+  color: var(--text);
+  font-size: 25px;
+  font-weight: 800;
+  margin-bottom: 22px;
+}
+
+.who-text p {
+  color: var(--text-secondary);
+  font-size: 16px;
+  line-height: 2;
+  margin-bottom: 17px;
+}
+
+.who-highlight {
+  padding: 40px 30px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  text-align: center;
+  transition: var(--transition);
+}
+
+.who-highlight:hover {
+  transform: translateY(-7px);
+  border-color: var(--primary);
+}
+
+.who-highlight > i {
+  width: 75px;
+  height: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 22px;
+  background: var(--bg-secondary);
+  color: var(--primary);
+  border-radius: 15px;
+  font-size: 30px;
+}
+
+.who-highlight h3 {
+  color: var(--text);
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.who-highlight p {
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* ========================================
+   OUR STORY
+======================================== */
+
+.our-story {
+  background: var(--bg);
+}
+
+.story-content {
+  padding: 40px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+}
+
+.story-content p {
+  color: var(--text-secondary);
+  font-size: 16px;
+  line-height: 2.1;
+  margin-bottom: 18px;
+}
+
+.story-content p:last-child {
+  margin-bottom: 0;
+}
+
+/* ========================================
+   VISION & MISSION
+======================================== */
+
+.vision-mission {
+  background: var(--bg-secondary);
+}
+
+.vision-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.vision-card {
+  padding: 40px 35px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  transition: var(--transition);
+}
+
+.vision-card:hover {
+  transform: translateY(-7px);
+  border-color: var(--primary);
+}
+
+.card-icon {
+  width: 65px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-secondary);
+  color: var(--primary);
+  border-radius: 14px;
+  font-size: 25px;
+  margin-bottom: 25px;
+}
+
+.vision-card h3 {
+  color: var(--text);
+  font-size: 23px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.vision-card p {
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 2;
+}
+
+/* ========================================
+   OUR VALUES
+======================================== */
+
+.our-values {
+  background: var(--bg);
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.value-card {
+  padding: 32px 25px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  transition: var(--transition);
+}
+
+.value-card:hover {
+  transform: translateY(-7px);
+  border-color: var(--primary);
+  background: var(--bg);
+}
+
+.value-card > i {
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+  color: var(--primary);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  font-size: 23px;
+  margin-bottom: 22px;
+}
+
+.value-card h3 {
+  color: var(--text);
+  font-size: 20px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.value-card p {
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* ========================================
+   WHY CHOOSE US
+======================================== */
+
+.why-us {
+  background: var(--bg-secondary);
+}
+
+.why-content {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.why-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 28px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  transition: var(--transition);
+}
+
+.why-item:hover {
+  transform: translateY(-5px);
+  border-color: var(--primary);
+}
+
+.why-item > i {
+  min-width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-secondary);
+  color: var(--primary);
+  border-radius: 12px;
+  font-size: 22px;
+}
+
+.why-item h3 {
+  color: var(--text);
+  font-size: 19px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.why-item p {
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* ========================================
+   OUR COMMITMENT
+======================================== */
+
+.our-commitment {
+  background: var(--bg);
+}
+
+.commitment-content {
+  padding: 65px 55px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  text-align: center;
+}
+
+.commitment-content h2 {
+  color: var(--text);
+  font-size: clamp(27px, 3vw, 40px);
+  font-weight: 800;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.commitment-content p {
+  max-width: 850px;
+  margin: 0 auto 30px;
+  color: var(--text-secondary);
+  font-size: 16px;
+  line-height: 2;
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 992px) {
+  .about-hero-content {
+    gap: 35px;
+  }
+
+  .about-hero-content p {
+    font-size: 14px;
+  }
+
+  .about-hero-image {
+    height: 400px;
+  }
+
+  .who-content {
+    grid-template-columns: 1fr;
+  }
+
+  .values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .about-hero,
+  .who-we-are,
+  .our-story,
+  .vision-mission,
+  .our-values,
+  .why-us,
+  .our-commitment {
+    padding: 65px 0;
+  }
+
+  .about-hero-content {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 35px;
+  }
+
+  .about-hero-image {
+    max-width: 100%;
+    width: 100%;
+    height: 350px;
+  }
+
+  .about-hero h1 {
+    font-size: clamp(32px, 7vw, 45px);
+  }
+
+  .vision-cards,
+  .why-content {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading {
+    margin-bottom: 35px;
+  }
+
+  .story-content {
+    padding: 28px;
+  }
+
+  .commitment-content {
+    padding: 45px 25px;
+  }
+}
+
+@media (max-width: 576px) {
+  .about-hero-image {
+    height: 280px;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .vision-card {
+    padding: 30px 25px;
+  }
+
+  .why-item {
+    padding: 22px;
+    gap: 15px;
+  }
+
+  .section-heading h2 {
+    font-size: 27px;
+  }
+
+  .section-heading p,
+  .story-content p,
+  .who-text p {
+    font-size: 14px;
+  }
+
+  .commitment-content h2 {
+    font-size: 27px;
+  }
+
+  .commitment-content p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 380px) {
+  .about-hero-image {
+    height: 240px;
+  }
+
+  .why-item {
+    flex-direction: column;
+  }
+
+  .commitment-content {
+    padding: 35px 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-hero h1 {
+    font-size: 32px;
+  }
+
+  .about-hero-content p {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 350px) {
+  .about-hero h1 {
+    font-size: 27px;
+  }
+}
